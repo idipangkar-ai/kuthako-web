@@ -15,6 +15,7 @@
 
 .footer-legal {
   display: flex;
+  flex-wrap: wrap;
   gap: 20px;
 }
 
@@ -37,7 +38,9 @@
     justify-content: space-between;
     gap: 12px;
     flex-direction: row;
-    white-space: nowrap;
+    white-space: normal;
+    align-items: flex-start;
+    flex-wrap: wrap;
     font-size: 10px;
   }
 

@@ -27,11 +27,13 @@ function FooterNavigation() {
       />
 
       <FooterColumn
-        title="Company"
+        title="Legal & support"
         links={[
-          ['About', '/about'],
-          ['Contact', '/contact'],
+          ['Why KuthaKo', '/why'],
+          ['Contact support', 'mailto:kuthako.official@gmail.com?subject=KuthaKo%20support'],
           ['Privacy', '/privacy'],
+          ['Terms', '/terms'],
+          ['Account deletion', 'https://api.kuthako.com/account-deletion'],
         ]}
       />
     </nav>
